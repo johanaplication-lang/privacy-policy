@@ -87,11 +87,11 @@
         <h1>Política de Privacidad</h1>
         <p class="subtitle">
             Prestamista Manager<br>
-            Última actualización: 1 de julio de 2026
+            Última actualización: 26 de diciembre de 2026
         </p>
 
         <div class="highlight">
-            <p><strong>Resumen:</strong> Prestamista Manager almacena todos tus datos exclusivamente en tu dispositivo. No recopilamos ni transmitimos tu información a servidores externos ni a terceros.</p>
+            <p><strong>Resumen:</strong> Prestamista Manager guarda los datos de tus clientes y préstamos en tu celular. No los enviamos a servidores nuestros ni los vendemos. Solo salen de tu celular si tú los compartes o guardas una copia en otro lugar.</p>
         </div>
 
         <h2>1. Información General</h2>
@@ -100,31 +100,31 @@
         <h2>2. Datos que la App Almacena</h2>
         <p>Para su funcionamiento, la App almacena los siguientes datos en el dispositivo del usuario:</p>
         <ul>
-            <li><strong>Clientes:</strong> nombre, teléfono, email, dirección, notas y foto (opcional)</li>
+            <li><strong>Clientes:</strong> nombre, teléfono, email, dirección, notas, ruta y fotos opcionales, incluidas las de su documento</li>
             <li><strong>Préstamos:</strong> monto, tasa de interés, número de cuotas, frecuencia de pago, estado y notas</li>
             <li><strong>Cuotas:</strong> montos, fechas de vencimiento, estados de pago</li>
-            <li><strong>Pagos:</strong> montos, fechas, tipo de pago y notas</li>
+            <li><strong>Pagos y caja:</strong> montos, fechas, tipo de pago, gastos y notas</li>
+            <li><strong>Contratos:</strong> firmas, codeudor y garantía, si el usuario los agrega</li>
             <li><strong>Preferencias:</strong> tema visual y configuración de la App</li>
         </ul>
 
         <h2>3. Almacenamiento Local</h2>
         <div class="highlight">
-            <p><strong>Todos los datos se almacenan exclusivamente en el dispositivo del usuario</strong> utilizando una base de datos SQLite local. La App no utiliza servidores externos ni almacenamiento en la nube.</p>
+            <p><strong>Los datos se guardan en el dispositivo del usuario</strong>, en una base de datos SQLite local. La App no los envía a servidores nuestros.</p>
         </div>
         <p>El código PIN de seguridad, cuando está habilitado, se almacena de forma segura mediante el sistema de almacenamiento seguro del dispositivo (Android Keystore).</p>
 
         <h2>4. Permisos de la App</h2>
 
         <h3>Acceso a Contactos</h3>
-        <p>La App solicita permiso para acceder a los contactos del dispositivo <strong>únicamente</strong> para permitir al usuario importar el nombre y teléfono de un contacto al crear un nuevo cliente. Este permiso es opcional y la App funciona completamente sin él.</p>
-        <p>La App no copia, sincroniza ni transmite la lista completa de contactos. Solo accede al contacto individual que el usuario selecciona manualmente.</p>
+        <p>Desde la versión 2.35, la App <strong>no pide permiso</strong> para leer los contactos. Al importar un cliente se abre el selector del sistema y la App recibe solo el contacto que el usuario elige. Las versiones anteriores pedían ese permiso, de forma opcional y con el mismo fin.</p>
 
-        <h3>Cámara y Galería (Foto del Cliente)</h3>
-        <p>La App solicita permiso de cámara y acceso a fotos <strong>únicamente</strong> para que el usuario pueda asignar una foto opcional a un cliente: puede tomarla con la cámara o elegir una imagen mediante el selector de fotos del sistema (la App solo recibe la imagen que el usuario selecciona, nunca la galería completa). Este permiso es opcional y la App funciona completamente sin él.</p>
+        <h3>Cámara y Galería (Fotos del Cliente)</h3>
+        <p>La App solicita permiso de cámara y acceso a fotos <strong>únicamente</strong> para que el usuario pueda asignar fotos opcionales a un cliente, incluidas las de su documento: puede tomarlas con la cámara o elegir una imagen mediante el selector de fotos del sistema (la App solo recibe la imagen que el usuario selecciona, nunca la galería completa). Este permiso es opcional y la App funciona completamente sin él.</p>
         <p>La foto se guarda exclusivamente en el almacenamiento privado de la App en el dispositivo y <strong>nunca se transmite</strong> a servidores externos ni a terceros. Al quitar o reemplazar la foto, el archivo anterior se elimina del dispositivo.</p>
 
         <h3>Acceso a Almacenamiento</h3>
-        <p>La App solicita acceso al almacenamiento del dispositivo para guardar y restaurar copias de seguridad (archivos JSON) cuando el usuario lo solicita explícitamente.</p>
+        <p>Desde la versión 2.35, la App <strong>no pide permiso</strong> de almacenamiento. Las copias de seguridad se guardan o se abren solo en el lugar que el usuario elige.</p>
 
         <h3>Integración con WhatsApp</h3>
         <p>La App permite generar mensajes de recordatorio que pueden enviarse manualmente a través de WhatsApp. La App únicamente abre la aplicación de WhatsApp con un mensaje prellenado; el envío del mensaje depende exclusivamente de la acción del usuario.</p>
@@ -133,14 +133,14 @@
         <h2>5. Copias de Seguridad (Backup)</h2>
         <p>La App permite al usuario exportar sus datos como un archivo JSON. Este proceso es:</p>
         <ul>
-            <li><strong>Manual:</strong> solo se genera cuando el usuario lo solicita</li>
+            <li><strong>Manual o automática:</strong> se genera cuando el usuario lo pide o, si él lo activa, de forma automática en la carpeta que eligió</li>
             <li><strong>Local:</strong> el archivo se guarda en el dispositivo o se comparte mediante las opciones del sistema</li>
             <li><strong>Responsabilidad del usuario:</strong> el usuario decide dónde guardar o enviar el archivo de backup</li>
         </ul>
-        <p>La App no realiza copias de seguridad automáticas ni transmite datos a servidores externos.</p>
+        <p>Estas copias no pasan por servidores nuestros.</p>
 
         <h2>6. Compras dentro de la App (Google Play Billing)</h2>
-        <p>Prestamista Manager ofrece una compra única opcional ("PRO") que desbloquea funciones adicionales. Las compras se procesan a través de <strong>Google Play Billing</strong> y son gestionadas por un servicio de terceros llamado <strong>RevenueCat</strong>.</p>
+        <p>Prestamista Manager ofrece el plan opcional PRO, por pago único o por suscripción anual, que desbloquea funciones adicionales. Las compras se procesan a través de <strong>Google Play Billing</strong> y son gestionadas por un servicio de terceros llamado <strong>RevenueCat</strong>.</p>
 
         <h3>Datos procesados por RevenueCat</h3>
         <p>Al realizar o restaurar una compra, RevenueCat procesa la siguiente información:</p>
@@ -164,7 +164,7 @@
             <li>No requiere registro de cuenta ni inicio de sesión</li>
             <li>No accede a la ubicación del dispositivo</li>
             <li>No accede al micrófono</li>
-            <li>No usa la cámara ni la galería en segundo plano: solo se abren cuando el usuario decide asignar una foto a un cliente, y esa foto permanece únicamente en el dispositivo</li>
+            <li>No usa la cámara ni la galería en segundo plano: solo se abren cuando el usuario decide asignar una foto a un cliente</li>
             <li>No comparte datos financieros con terceros</li>
         </ul>
 
